@@ -1,7 +1,7 @@
-# Empresta Aí
+# EmprestaAi
 
 Já emprestou algo para um amigo e esqueceu com quem estava? 
-O **Empresta Aí** ajuda você a anotar tudo o que emprestou, 
+O **EmprestaAi** ajuda você a anotar tudo o que emprestou, 
 para quem e quando deve voltar.
 
 ## O que é?
